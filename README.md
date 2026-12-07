@@ -72,16 +72,32 @@ Browserbase is a browser-agent platform that provides managed, headless Chromium
 
 Everything profiled for Browserbase is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/browserbase/](https://apis.io/providers/browserbase/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (14)
 
-- [Browserbase Contexts API](https://apis.io/apis/browserbase/browserbase-contexts-api/) — The Contexts API from Browserbase — 2 operation(s) for contexts.
 - [Browserbase Extensions API](https://apis.io/apis/browserbase/browserbase-extensions-api/) — The Extensions API from Browserbase — 2 operation(s) for extensions.
 - [Browserbase Projects API](https://apis.io/apis/browserbase/browserbase-projects-api/) — The Projects API from Browserbase — 3 operation(s) for projects.
 - [Browserbase Sessions API](https://apis.io/apis/browserbase/browserbase-sessions-api/) — The Sessions API from Browserbase — 6 operation(s) for sessions.
+- [Browserbase Agents API](https://apis.io/apis/browserbase/browserbase-agents-api/) — The Agents API from Browserbase — 7 operation(s) for agents.
+- [Browserbase Certificates API](https://apis.io/apis/browserbase/browserbase-certificates-api/) — The Certificates API from Browserbase — 2 operation(s) for certificates.
+- [Browserbase Downloads API](https://apis.io/apis/browserbase/browserbase-downloads-api/) — The Downloads API from Browserbase — 2 operation(s) for downloads.
+- [Browserbase Fetch API](https://apis.io/apis/browserbase/browserbase-fetch-api/) — The Fetch API from Browserbase — 1 operation(s) for fetch.
+- [Browserbase Functions API](https://apis.io/apis/browserbase/browserbase-functions-api/) — The Functions API from Browserbase — 13 operation(s) for functions.
+- [Browserbase Search API](https://apis.io/apis/browserbase/browserbase-search-api/) — The Search API from Browserbase — 1 operation(s) for search.
+- [Browserbase Secrets API](https://apis.io/apis/browserbase/browserbase-secrets-api/) — The Secrets API from Browserbase — 3 operation(s) for secrets.
+- [Browserbase Webhooks API](https://apis.io/apis/browserbase/browserbase-webhooks-api/) — The Webhooks API from Browserbase — 3 operation(s) for webhooks.
+- [Browserbase Contexts API](https://apis.io/apis/browserbase/browserbase-contexts-api/) — The Contexts API from Browserbase, for contexts.
+- [Browserbase Labels API](https://apis.io/apis/browserbase/browserbase-labels-api/) — The Labels API from Browserbase, for labels.
+- [Browserbase Navigation Policies API](https://apis.io/apis/browserbase/browserbase-navigation-policies-api/) — The Navigation Policies API from Browserbase, for navigation policies.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Browserbase Webhooks](https://apis.io/asyncapis/browserbase/browserbase-webhooks/)
 
 #### Agentic access (1)
 
@@ -89,13 +105,27 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Browserbase Agentic Access](https://apis.io/agentic-access/browserbase/browserbase-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (17)
 
 The data models the API reads and writes.
 
+- [Agent](https://apis.io/schemas/browserbase/browserbase-agent/)
+- [AgentRun](https://apis.io/schemas/browserbase/browserbase-agent-run/)
+- [BrowserbaseProxyConfig](https://apis.io/schemas/browserbase/browserbase-browserbase-proxy-config/)
+- [Certificate](https://apis.io/schemas/browserbase/browserbase-certificate/)
 - [Browserbase Context](https://apis.io/schemas/browserbase/browserbase-context/)
+- [Download](https://apis.io/schemas/browserbase/browserbase-download/)
+- [ExternalProxyConfig](https://apis.io/schemas/browserbase/browserbase-external-proxy-config/)
+- [Function](https://apis.io/schemas/browserbase/browserbase-function/)
+- [FunctionBuild](https://apis.io/schemas/browserbase/browserbase-function-build/)
+- [FunctionVersion](https://apis.io/schemas/browserbase/browserbase-function-version/)
+- [Invocation](https://apis.io/schemas/browserbase/browserbase-invocation/)
+- [NoneProxyConfig](https://apis.io/schemas/browserbase/browserbase-none-proxy-config/)
 - [Browserbase Project](https://apis.io/schemas/browserbase/browserbase-project/)
+- [Secret](https://apis.io/schemas/browserbase/browserbase-secret/)
+- [SecretsKeypair](https://apis.io/schemas/browserbase/browserbase-secrets-keypair/)
 - [Browserbase Session](https://apis.io/schemas/browserbase/browserbase-session/)
+- [Webhook](https://apis.io/schemas/browserbase/browserbase-webhook/)
 
 #### JSON Structure (3)
 
@@ -137,6 +167,23 @@ Postman and Open Collection request collections.
 - [Browserbase Contexts Projects API](https://apis.io/collections/browserbase/open-browserbase-projects-api/)
 - [Browserbase Contexts Sessions API](https://apis.io/collections/browserbase/open-browserbase-sessions-api/)
 
+#### Overlays (12)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Browserbase Agents Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-agents-api-phrasing-overlay/)
+- [Browserbase Certificates Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-certificates-api-phrasing-overlay/)
+- [Browserbase Contexts Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-contexts-api-phrasing-overlay/)
+- [Browserbase Downloads Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-downloads-api-phrasing-overlay/)
+- [Browserbase Extensions Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-extensions-api-phrasing-overlay/)
+- [Browserbase Fetch Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-fetch-api-phrasing-overlay/)
+- [Browserbase Functions Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-functions-api-phrasing-overlay/)
+- [Browserbase Projects Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-projects-api-phrasing-overlay/)
+- [Browserbase Search Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-search-api-phrasing-overlay/)
+- [Browserbase Secrets Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-secrets-api-phrasing-overlay/)
+- [Browserbase Sessions Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-sessions-api-phrasing-overlay/)
+- [Browserbase Webhooks Api Phrasing Overlay](https://apis.io/overlays/browserbase/browserbase-webhooks-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -152,11 +199,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Browserbase Domain Security](https://apis.io/security/browserbase/browserbase-domain-security/)
 - [Browserbase Vulnerability Disclosure](https://apis.io/security/browserbase/browserbase-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Browserbase Plans Pricing](https://apis.io/plans/browserbase/browserbase-plans-pricing/)
+- [Browserbase Price Estimates](https://apis.io/plans/browserbase/browserbase-price-estimates/)
 
 #### Rate limits (1)
 
@@ -176,6 +224,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.browserbase.com)
 - [Documentation](https://docs.browserbase.com)
+- [Getting started](https://docs.browserbase.com/welcome/getting-started)
 - [API reference](https://docs.browserbase.com/reference/introduction)
 - [Pricing](https://www.browserbase.com/pricing)
 - [Changelog](https://www.browserbase.com/changelog)
@@ -187,18 +236,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 59.2** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 51.1 |
+| Contract quality | 62.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 50.0 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 60.7 |
-| Access clarity | 50.0 |
+| Access clarity | 83.0 |
 
-**Agent readiness 23.0** — agent-aware
+**Agent readiness 22.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,12 +258,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | deployed |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -223,6 +272,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
