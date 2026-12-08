@@ -105,27 +105,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Browserbase Agentic Access](https://apis.io/agentic-access/browserbase/browserbase-agentic-access/)
 
-#### JSON Schema (17)
+#### JSON Schema (26)
 
 The data models the API reads and writes.
 
+- [ActRequest](https://apis.io/schemas/browserbase/browserbase-act-request/)
 - [Agent](https://apis.io/schemas/browserbase/browserbase-agent/)
+- [AgentExecuteRequest](https://apis.io/schemas/browserbase/browserbase-agent-execute-request/)
 - [AgentRun](https://apis.io/schemas/browserbase/browserbase-agent-run/)
 - [BrowserbaseProxyConfig](https://apis.io/schemas/browserbase/browserbase-browserbase-proxy-config/)
 - [Certificate](https://apis.io/schemas/browserbase/browserbase-certificate/)
 - [Browserbase Context](https://apis.io/schemas/browserbase/browserbase-context/)
+- [ContextCookie](https://apis.io/schemas/browserbase/browserbase-context-cookie/)
 - [Download](https://apis.io/schemas/browserbase/browserbase-download/)
 - [ExternalProxyConfig](https://apis.io/schemas/browserbase/browserbase-external-proxy-config/)
+- [ExtractRequest](https://apis.io/schemas/browserbase/browserbase-extract-request/)
 - [Function](https://apis.io/schemas/browserbase/browserbase-function/)
 - [FunctionBuild](https://apis.io/schemas/browserbase/browserbase-function-build/)
 - [FunctionVersion](https://apis.io/schemas/browserbase/browserbase-function-version/)
 - [Invocation](https://apis.io/schemas/browserbase/browserbase-invocation/)
+- [Label](https://apis.io/schemas/browserbase/browserbase-label/)
+- [NavigateRequest](https://apis.io/schemas/browserbase/browserbase-navigate-request/)
+- [NavigationPolicy](https://apis.io/schemas/browserbase/browserbase-navigation-policy/)
 - [NoneProxyConfig](https://apis.io/schemas/browserbase/browserbase-none-proxy-config/)
+- [ObserveRequest](https://apis.io/schemas/browserbase/browserbase-observe-request/)
 - [Browserbase Project](https://apis.io/schemas/browserbase/browserbase-project/)
 - [Secret](https://apis.io/schemas/browserbase/browserbase-secret/)
 - [SecretsKeypair](https://apis.io/schemas/browserbase/browserbase-secrets-keypair/)
 - [Browserbase Session](https://apis.io/schemas/browserbase/browserbase-session/)
-- [Webhook](https://apis.io/schemas/browserbase/browserbase-webhook/)
+- [SessionStartRequest](https://apis.io/schemas/browserbase/browserbase-session-start-request/)
+- …and 1 more published on APIs.io
 
 #### JSON Structure (3)
 
